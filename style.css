@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&display=swap');
+
+body {
+    font-family: 'Nanum Myeongjo', serif;
+    line-height: 1.8;
+    color: #111; /* 기존 #333에서 #111로 변경하여 글씨 색을 더 어둡고 진하게 만듭니다 */
+    font-weight: 500; /* 글씨 자체의 두께감을 살짝 더해줍니다 (기본은 400) */
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+h1, h2, h3 { color: #222; text-align: center; margin-bottom: 40px; }
+
+p { 
+    margin-bottom: 24px; 
+    text-align: justify; 
+    word-break: keep-all; 
+    text-indent: 16px; 
+}
+
+/* 네비게이션 버튼 (하이퍼링크를 버튼처럼 보이게) */
+.btn-wrap { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px; 
+    border-top: 1px solid #ddd; 
+    padding-top: 20px; 
+    clear: both;
+}
+.btn-wrap.center { justify-content: center; }
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-family: inherit;
+    background-color: transparent;
+    border: 1px solid #555;
+    color: #555;
+    padding: 10px 24px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+.btn:hover { background-color: #555; color: #fff; }
+
+.btn-home { border-color: #bbb; color: #777; }
+.btn-home:hover { background-color: #bbb; color: #fff; }
+
+/* 홈 화면 목차 스타일 */
+.home-menu { list-style: none; padding: 0; margin-top: 50px; }
+.home-menu li { margin-bottom: 0px; text-align: center; }
+.home-menu .btn-menu { 
+    display: inline-block; width: 100%; max-width: 400px; 
+    border: none; border-bottom: 1px solid #ccc; 
+    padding: 15px; font-size: 18px; text-decoration: none; color: #333;
+}
+.home-menu .btn-menu:hover { background-color: #f0f0f0; color: #000; border-bottom: 1px solid #000; }
+/* 첫 번째 목차의 위쪽에도 선 추가 */
+.home-menu li:first-child .btn-menu { border-top: 1px solid #ccc; }
+.home-menu li:first-child .btn-menu:hover { border-top: 1px solid #000; }
+
+/* 세부 목차 (Page 3 Home) 갤러리 스타일 */
+.gallery-menu { display: flex; flex-direction: column; gap: 40px; margin-top: 40px; }
+.gallery-item { text-align: center; text-decoration: none; color: #333; transition: opacity 0.3s; display: block; }
+.gallery-item:hover { opacity: 0.7; }
+.img-placeholder { 
+    width: 100%; height: 250px; background-color: #e0e0e0; 
+    display: flex; align-items: center; justify-content: center;
+    color: #888; font-size: 14px; margin-bottom: 15px;
+}
+
+/* 본문 내 이미지 자리 */
+.content-img {
+    width: 100%; height: 400px; background-color: #e0e0e0;
+    display: flex; align-items: center; justify-content: center;
+    color: #888; margin: 40px 0;
+}
+
+/* 3-1 페이지 전용 (텍스트가 감싸는 이미지) */
+.wrapping-content-wrapper { overflow: auto; margin-top: 40px; }
+.floated-img {
+    float: left; width: 45%; max-width: 350px; height: auto; aspect-ratio: 4 / 5;
+    background-color: #e0e0e0; display: flex; align-items: center; justify-content: center;
+    color: #888; margin-right: 24px; margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+    .floated-img { float: none; width: 100%; max-width: 100%; margin-right: 0; margin-bottom: 24px; }
+}
